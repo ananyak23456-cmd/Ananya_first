@@ -1,0 +1,50 @@
+*{
+    margin:0;
+    padding:0;
+}
+.navbar{
+    height: 5rem;
+    background-color: rgb(9, 9, 56);
+}
+.text{
+    color:white;
+    text-align: center;
+    line-height: 5rem;
+}
+.ch{
+    height:200px;
+    width:200px;
+    border-radius: 50%;
+    margin-right:100px;
+}
+img{
+    height:200px;
+    width:200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.choice{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+    align-items: center;
+}
+.ch:hover{
+    border:5px solid black;
+}
+.score{
+    display: flex;
+    font-size:2rem;
+    margin-top:25rem;
+    gap:5rem;
+    justify-content: center;
+    align-items: center;
+}
+.message{
+    margin-top:5rem;
+}
+.op{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
